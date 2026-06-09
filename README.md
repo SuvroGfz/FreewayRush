@@ -10,7 +10,7 @@ Here is a look at the game's high-speed action and slick visual menus:
 
 ### Main Menu Interface
 *(Using the custom-designed background menu textures from the project)*
-![Main Menu Background](./Assets/Photos/freeway%20%rush.png)
+![Main Menu Background](./Assets/Photos/freeway%20rush.png)
 
 ### Active Gameplay
 *(Fast-paced lane dodging with low-poly custom vehicles)*
